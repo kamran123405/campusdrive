@@ -1,0 +1,12 @@
+{
+  "name": "campusdrive-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/build.js",
+    "check": "node --check app.js && node --check server.js && node --check config.js"
+  },
+  "engines": { "node": ">=20" }
+}

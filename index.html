@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CampusDrive · ABES workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">▰</span><div>CampusDrive<small>ABES CLOUD WORKSPACE</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav id="navigation">
+      <button class="nav active" data-view="files"><span>▤</span> My files</button>
+      <button class="nav" data-view="activity"><span>◷</span> Activity</button>
+      <button class="nav" data-view="usage"><span>▥</span> Storage usage</button>
+    </nav>
+    <div class="side-bottom"><div class="avatar">AC</div><div><strong>Campus workspace</strong><small>Local demonstration</small></div></div>
+  </aside>
+  <main>
+    <header><div class="breadcrumb">Workspace <span>/</span> <b id="crumb">My files</b></div><span class="badge"><i></i> Local demo</span></header>
+    <section class="content">
+      <div class="eyebrow">ABES · FILE WORKSPACE</div>
+      <div class="heading"><div><h1 id="title">My files</h1><p id="subtitle">Organize your club’s documents in one place.</p></div><button class="primary" id="uploadButton">＋ Upload file</button></div>
+      <input id="fileInput" type="file" multiple accept=".pdf,.png,.jpg,.docx" hidden>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div class="storage-card">
+        <div class="storage-icon">▥</div>
+        <div class="storage-info"><div class="storage-top"><strong>Storage capacity</strong><span id="percent"></span></div>
+          <div class="track"><div id="bar"></div></div><small id="storageText"></small></div>
+      </div>
+      <section id="filesView">
+        <div class="section-head"><div><h2>Files</h2><p id="fileCount"></p></div><input id="search" type="search" placeholder="Search files…" aria-label="Search files"></div>
+        <div id="dropZone" class="drop">Drop files here or <button id="browse">browse files</button><small>PDF, PNG, JPG, DOCX</small></div>
+        <div class="table-wrap"><table><thead><tr><th>Name</th><th>Size</th><th>Version</th><th>Updated</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div>
+        <div id="empty" class="empty">No files yet. Upload a document to get started.</div>
+      </section>
+      <section id="activityView" hidden><h2>Activity log</h2><p>Recent actions in this session.</p><div id="events"></div></section>
+      <section id="usageView" hidden><h2>Storage history</h2><p>Stored versions over this session.</p><div id="chart" class="chart"></div></section>
+    </section>
+  </main>
+  <dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" aria-label="Close">×</button></div><div id="dialogBody"></div></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
