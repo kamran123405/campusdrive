@@ -62,7 +62,7 @@ Tenant signup, invitations, roles, tenant isolation, persistent cloud storage, e
 | --- | --- |
 | Live demo | Pending |
 | Health | Pending |
-| GitHub | Pending |
+| GitHub | https://github.com/kamran123405/campusdrive |
 | Demo video | Pending |
 
 # Declaration
