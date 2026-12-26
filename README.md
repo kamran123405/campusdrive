@@ -28,7 +28,7 @@ The required cloud architecture would include a hosted frontend and API on a Paa
 
 # Proof of zero cost
 
-The local demonstration uses Node.js and browser APIs without paid services. No cloud account was created, no card was entered and no paid plan was started by this implementation. Record actual services and confirm their plans after deployment.
+The frontend and health function are deployed on the Vercel Hobby plan. No paid plan or external database or file storage has been configured for this prototype. No card was entered as part of this work.
 
 # Scaling to 800 users
 
@@ -38,7 +38,7 @@ The local demonstration has no shared backend for files. In the proposed deploym
 
 Install Node.js 20 or newer. From this directory run `npm start`, then open http://localhost:3000. Run `npm run check` for JavaScript syntax checks.
 
-Environment variable names are listed in `.env.example`. Set them in the process environment when needed. The server does not automatically read a .env file.
+Environment variable names are listed in `.env.example`. Set them in the process environment when needed. The local server does not automatically read a .env file. The deployed health response currently reports `roll_no: "UNSET"` because the student's roll number has not been provided.
 
 Implemented endpoint
 
@@ -60,8 +60,8 @@ Tenant signup, invitations, roles, tenant isolation, persistent cloud storage, e
 
 | Item | Link |
 | --- | --- |
-| Live demo | Pending |
-| Health | Pending |
+| Live demo | https://campusdrive-kamrankhan4ku-5499.vercel.app/ |
+| Health | https://campusdrive-kamrankhan4ku-5499.vercel.app/health |
 | GitHub | https://github.com/kamran123405/campusdrive |
 | Demo video | Pending |
 
